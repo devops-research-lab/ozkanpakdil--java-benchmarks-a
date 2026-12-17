@@ -1,9 +1,12 @@
 name: 🤖 Auto merge Dependabot
-on: pull_request
-permissions: {pull-requests: write, contents: write}
+permissions:
+  pull-requests: write
+  contents: write
 jobs:
   automerge:
     runs-on: ubuntu-latest
     if: github.actor == 'dependabot[bot]'
     steps:
-      - uses: fastify/github-action-merge-dependabot@v3
+    - uses: fastify/github-action-merge-dependabot@v3
+'on':
+  workflow_dispatch: null
